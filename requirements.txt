@@ -1,0 +1,19 @@
+# Arduino Library Dependencies / Зависимости библиотек Arduino
+# Install these libraries via Arduino IDE Library Manager
+# Установите эти библиотеки через Менеджер библиотек Arduino IDE
+
+# FastLED Library
+# Version: 3.6.0 or later
+# Installation: Tools -> Manage Libraries -> Search "FastLED" -> Install
+# Установка: Инструменты -> Управление библиотеками -> Поиск "FastLED" -> Установить
+FastLED>=3.6.0
+
+# ESP32 Board Support
+# Installation: File -> Preferences -> Additional Board Manager URLs
+# Add: https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+# Then: Tools -> Board -> Boards Manager -> Search "ESP32" -> Install
+# Установка: Файл -> Настройки -> Дополнительные ссылки для менеджера плат
+# Добавить: https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+# Затем: Инструменты -> Плата -> Менеджер плат -> Поиск "ESP32" -> Установить
+esp32>=3.0.0
+
